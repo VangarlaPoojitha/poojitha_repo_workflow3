@@ -1,0 +1,3 @@
+{
+	"name":"poojitha"
+	"school":"nbems"
